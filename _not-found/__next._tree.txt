@@ -1,6 +1,6 @@
-:HL["/proyecto-lazarus/_next/static/chunks/3t41wn8_zg7mi.css","style"]
+:HL["/proyecto-lazarus/_next/static/chunks/1qrczmk2o4sy8.css","style"]
 :HL["/proyecto-lazarus/fuentes/archivo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/proyecto-lazarus/fuentes/lazarus-alta.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"AjEdSd1spZ0gVd-O9tV2g","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"6PFUFOOPFOgnYirmbqEdb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
